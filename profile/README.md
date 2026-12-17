@@ -1,6 +1,6 @@
 # Mauna Studio
 
-**Animation, renders and video in a blocky style, made by hand or together with AI.**
+**A program for rendering and making trailers, animations and videos in a blocky style.**
 
 Mauna Studio is part of **[Mides Projects](https://github.com/Mides-Projects)**. It is the studio behind Mides'
 trailers, banners, shorts and 3D models.
@@ -14,8 +14,7 @@ trailers, banners, shorts and 3D models.
 
 ## How it works
 
-Model, animate, light, render and edit, all in one program. Work by hand, ask Claude for help, or mix both on
-the same project. Mauna Studio learns from every project, so each one comes out better than the last.
+Model, animate, light, render and edit, all in one program, with built-in assistance for every step.
 
 ---
 
