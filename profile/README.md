@@ -32,7 +32,7 @@ a full program for a team: model, animate, light, render and edit in one place, 
 |---|---|
 | `mauna` | Engine, Studio app, server, render worker, SDK and MCP, command line, tools and API contracts |
 | `mauna-web` | The team panel |
-| `mauna-cerebro` | The brain: references, lessons, recipes and guides |
+| `mauna-brain` | The brain: references, lessons, recipes and guides |
 
 Repositories are private. Access is managed by Mides Projects.
 
