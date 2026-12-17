@@ -1,42 +1,22 @@
 # Mauna Studio
 
-**A studio for blocky animation, rendering and video, built to work hand in hand with Claude.**
+**Animation, renders and video in a blocky style, made by hand or together with AI.**
 
-Mauna Studio is part of **[Mides Projects](https://github.com/Mides-Projects)**. It grew out of Mauna, the
-renderer and production suite behind Mides' trailers, banners, shorts and Blockbench models, and turns it into
-a full program for a team: model, animate, light, render and edit in one place, by hand or with AI.
+Mauna Studio is part of **[Mides Projects](https://github.com/Mides-Projects)**. It is the studio behind Mides'
+trailers, banners, shorts and 3D models.
 
-## What we are building
+## What you can make
 
-| Area | What it does |
-|---|---|
-| **Studio** | The desktop app: Model, Scene, Animate, Render and Edit sections, with Claude built in |
-| **Engine** | The renderer and formats: worlds, characters, rigs, models, light, sound and video compositing |
-| **Server** | Accounts through Mides profiles, shared projects, live presence, the render queue and the brain |
-| **Brain** | What Mauna has learned: references, lessons, recipes and taste, the same on every machine |
-| **Web** | The team panel: who is working, access and roles, render queue and activity |
+- **3D models** for servers and games, with their textures and animations.
+- **Banners and posters** with cinematic light.
+- **Trailers and short films** with characters that walk, talk and act.
+- **Vertical videos** for TikTok, Shorts and Reels.
 
-## Principles
+## How it works
 
-- **One API for people and AI.** Every edit is a small operation that the app, Claude (through MCP) and the
-  command line use alike, so work by hand and work with Claude mix freely.
-- **Mauna learns.** Every reference, correction and approval goes into the brain, and lessons that repeat become
-  automatic checks.
-- **Fast renders.** The same engine draws the live viewport and the final frame, and reuses work between
-  frames instead of starting over.
-- **Access by invitation.** Only Mides profiles with Mauna access can sign in.
-
-## Repositories
-
-| Repository | Contents |
-|---|---|
-| `mauna` | Engine, Studio app, server, render worker, SDK and MCP, command line, tools and API contracts |
-| `mauna-web` | The team panel |
-| `mauna-brain` | The brain: references, lessons, recipes and guides |
-
-Repositories are private. Access is managed by Mides Projects.
+Model, animate, light, render and edit, all in one program. Work by hand, ask Claude for help, or mix both on
+the same project. Mauna Studio learns from every project, so each one comes out better than the last.
 
 ---
 
-Mauna Studio is not affiliated with Mojang or Microsoft. No game assets are stored or distributed: they are read
-at runtime from each user's own copy of the game.
+Mauna Studio is not affiliated with Mojang or Microsoft.
